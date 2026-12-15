@@ -1,7 +1,13 @@
 package Basic_Cheze;
 
+import java.util.Scanner;
+
 public class firstHang {
-    static void main() {
-        System.out.println("hello world");
+    void main() {
+        Scanner sb = new Scanner(System.in);
+        System.out.print("Enter Number: ");
+        int n = sb.nextInt();
+        if(n%2 == 0) System.out.println("Even Number.");
+        else System.out.println("Odd Number.");
     }
 }
